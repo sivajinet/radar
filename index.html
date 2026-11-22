@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Radar TV | Always on the Radar</title>
+    <style>
+        /* Modern Reset and Variables */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        :root {
+            --bg-color: #0b0f19;
+            --card-bg: #1e2640;
+            --accent-color: #00ffcc;
+            --text-main: #ffffff;
+            --text-muted: #94a3b8;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.6;
+        }
+
+        /* Navigation */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 5%;
+            background-color: rgba(11, 15, 25, 0.8);
+            backdrop-filter: blur(10px);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: 800;
+            letter-spacing: 1px;
+        }
+
+        .logo span {
+            color: var(--accent-color);
+        }
+
+        nav a {
+            color: var(--text-main);
+            text-decoration: none;
+            margin-left: 20px;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--accent-color);
+        }
+
+        /* Hero & Description Section */
+        .hero-section {
+            max-width: 1200px;
+            margin: 60px auto;
+            padding: 0 20px;
+            text-align: center;
+        }
+
+        .hero-section h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            font-weight: 800;
+        }
+
+        .hero-section p {
+            font-size: 1.2rem;
+            color: var(--text-muted);
+            max-width: 800px;
+            margin: 0 auto 40px auto;
+        }
+
+        /* Call to Action Button */
+        .cta-btn {
+            background-color: var(--accent-color);
+            color: #000000;
+            padding: 12px 30px;
+            border: none;
+            border-radius: 5px;
+            font-size: 1rem;
+            font-weight: 700;
+            cursor: pointer;
+            text-decoration: none;
+            transition: transform 0.2s, box-shadow 0.2s;
+            display: inline-block;
+        }
+
+        .cta-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 15px rgba(0, 255, 204, 0.4);
+        }
+
+        /* Video / Feature Showcase Grid */
+        .content-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .card {
+            background-color: var(--card-bg);
+            border-radius: 8px;
+            overflow: hidden;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card-video-placeholder {
+            background: linear-gradient(45deg, #111, #222);
+            height: 180px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--accent-color);
+            font-weight: bold;
+        }
+
+        .card-info {
+            padding: 20px;
+        }
+
+        .card-info h3 {
+            margin-bottom: 10px;
+            font-size: 1.2rem;
+        }
+
+        .card-info p {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 40px 20px;
+            margin-top: 60px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header>
+        <div class="logo">RADA<span>R</span> TV</div>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Videos</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Main Hero Description -->
+    <section class="hero-section">
+        <h1>If it’s happening, it’s on our radar.</h1>
+        <p>Welcome to Radar TV, your ultimate destination for everything worth watching! We keep our radar locked on the latest trending news, cutting-edge technology, entertainment highlights, and deep-dive documentaries. Stay ahead of the curve.</p>
+        <a href="#" class="cta-btn">Subscribe Now</a>
+    </section>
+
+    <!-- Showcase Grid -->
+    <main class="content-grid">
+        <div class="card">
+            <div class="card-video-placeholder">[ Latest News Broadcast ]</div>
+            <div class="card-info">
+                <h3>Global Tech Trends</h3>
+                <p>A closer look at the technology shifting our world this week.</p>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-video-placeholder">[ Documentary Stream ]</div>
+            <div class="card-info">
+                <h3>Under the Radar: Untold Stories</h3>
+                <p>Deep-dive investigative journalism uncovering hidden perspectives.</p>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-video-placeholder">[ Entertainment Highlight ]</div>
+            <div class="card-info">
+                <h3>Pop Culture Breakdown</h3>
+                <p>The biggest moments in movies, music, and online entertainment.</p>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Radar TV. All rights reserved. Always keeping watch.</p>
+    </footer>
+
+</body>
+</html>
